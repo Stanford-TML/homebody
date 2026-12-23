@@ -2,20 +2,20 @@
 
 <p align="center">
   <a href="https://giohuh.com">Gio Huh</a><sup>1,2</sup> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/caydengu/">Cayden Gu</a><sup>2</sup> &nbsp;&nbsp;
-  <a href="https://www.takaratruong.com/">Takara E. Truong</a><sup>2</sup> &nbsp;&nbsp;
-  <a href="https://profiles.stanford.edu/c-karen-liu">C. Karen Liu</a><sup>2,†</sup> &nbsp;&nbsp;
-  <a href="https://guytevet.github.io/">Guy Tevet</a><sup>2,†</sup>
+  <a href="https://www.linkedin.com/in/caydengu/">Cayden Gu</a><sup>1</sup> &nbsp;&nbsp;
+  <a href="https://www.takaratruong.com/">Takara E. Truong</a><sup>1</sup> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/justin-gu-75b9aa204/">Justin Gu</a><sup>1</sup> &nbsp;&nbsp;
+  <a href="https://profiles.stanford.edu/c-karen-liu">C. Karen Liu</a><sup>1,†</sup> &nbsp;&nbsp;
+  <a href="https://guytevet.github.io/">Guy Tevet</a><sup>1,†</sup>
 </p>
 
 <p align="center">
-  <sup>1</sup> Caltech &nbsp; <sup>2</sup> Stanford University &nbsp; <sup>†</sup> Equal advising
+  <sup>1</sup> Stanford University &nbsp; <sup>2</sup> Caltech &nbsp; <sup>†</sup> Equal advising
 </p>
 
 <p align="center">
-  <a href="https://tml.stanford.edu/homebody/">
-    <img src="https://img.shields.io/badge/Project_Page-8C1515?style=for-the-badge" alt="Project Page">
-  </a>
+  <a href="https://tml.stanford.edu/homebody/"><img src="https://img.shields.io/badge/Project_Page-8C1515?style=for-the-badge" alt="Project Page"></a>&nbsp;
+  <a href="https://arxiv.org/abs/2612.36163"><img src="https://img.shields.io/badge/Paper-8C1515?style=for-the-badge" alt="Paper on arXiv"></a>
 </p>
 
 <p align="center">
@@ -323,16 +323,19 @@ you can, the replay video from `tools/compose_cockpit.py`.
 [architecture guide](guides/architecture.md) shows the SIM and REAL2SIM layers.
 </details>
 
-## Bibtex
+## BibTeX
 
 If you find this code useful in your research, please cite:
 
 ```bibtex
 @misc{huh2026homebody,
-  author = {Huh, Gio and Gu, Cayden and Truong, Takara E. and Liu, C. Karen and Tevet, Guy},
+  author = {Huh, Gio and Gu, Cayden and Truong, Takara E. and Gu, Justin and Liu, C. Karen and Tevet, Guy},
   title = {{HomeBody}: A Humanoid That Explores, Remembers, and Acts on Its Own},
   year = {2026},
-  url = {https://tml.stanford.edu/homebody/}
+  eprint = {2612.36163},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.36163}
 }
 ```
 
